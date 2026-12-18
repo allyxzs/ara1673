@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Native bees",
+      "value": 26,
+      "secondary": 8
+    },
+    {
+      "name": "Butterflies",
+      "value": 14,
+      "secondary": 7
+    },
+    {
+      "name": "Hummingbirds",
+      "value": 9,
+      "secondary": 10
+    },
+    {
+      "name": "Hoverflies",
+      "value": 18,
+      "secondary": 6
+    },
+    {
+      "name": "Beetles",
+      "value": 7,
+      "secondary": 5
+    },
+    {
+      "name": "Moths",
+      "value": 11,
+      "secondary": 6
+    }
+  ]
+}
